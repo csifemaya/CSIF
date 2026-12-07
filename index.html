@@ -35,7 +35,7 @@
         <h2 class="h3 fw-bold text-center mb-4">¿Qué necesitas consultar?</h2>
         <div class="row">
       <div class="col-12 col-md-6 col-lg-4 mb-4">
-        <a class="card shadow-sm link-card h-100" data-link="fondoSocial" href="#" target="_blank" rel="noopener noreferrer" aria-label="Abrir Fondo Social">
+        <div class="card shadow-sm h-100">
           <div class="card-body text-center d-flex flex-column">
             <div class="d-flex align-items-center justify-content-center mb-3">
               <div class="icon-wrap" aria-hidden="true">
@@ -43,10 +43,11 @@
               </div>
             </div>
             <h3 class="h5 card-title">Fondo Social</h3>
+            <p><a href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=FRfchtB7k%2B29Hd5zqvq9cg%3D%3D" target="_blank" rel="noopener noreferrer">Licitación cesta 2026</a></p>
             <p class="card-text">Consulta la información y los recursos relacionados con el Fondo Social.</p>
-            <span class="btn btn-primary mt-auto align-self-center">Abrir recurso</span>
+            <a class="btn btn-primary mt-auto align-self-center" data-link="fondoSocial" href="#">Abrir recurso</a>
           </div>
-        </a>
+        </div>
       </div>
 
       <div class="col-12 col-md-6 col-lg-4 mb-4">
@@ -108,6 +109,20 @@
           </div>
         </a>
       </div>
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <a class="card shadow-sm link-card h-100" data-link="videos" href="#" target="_blank" rel="noopener noreferrer" aria-label="Abrir Vídeos">
+          <div class="card-body text-center d-flex flex-column">
+            <div class="d-flex align-items-center justify-content-center mb-3">
+              <div class="icon-wrap" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg>
+              </div>
+            </div>
+            <h3 class="h5 card-title">Vídeos</h3>
+            <p class="card-text">Consulta vídeos de interés para la plantilla.</p>
+            <span class="btn btn-primary mt-auto align-self-center">Ver vídeos</span>
+          </div>
+        </a>
+      </div>
     </div>
       </div>
     </section>
@@ -124,7 +139,8 @@
       permisos: "permisos.html",
       test: "test.html",
       vacaciones: "vacaciones.html",
-      enlaces: "enlaces.html"
+      enlaces: "enlaces.html",
+      videos: "Videos.html"
     };
 
     document.querySelectorAll("[data-link]").forEach((card) => {
